@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "cookieclient",
+  "version": "${version}",
+  "name": "COOKIE CLIENT",
+  "description": "A lightweight visual and HUD client-side mod.",
+  "authors": ["Cookie Client"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["gg.cookieclient.CookieClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
