@@ -22,7 +22,7 @@ public final class CookieClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         menuKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
-                "key.cookieclient.menu", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_RIGHT_SHIFT,
+                "key.cookieclient.menu", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_F8,
                 KeyBinding.Category.MISC));
         hudKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.cookieclient.hud", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_H,
